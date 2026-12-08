@@ -34,7 +34,7 @@ const Hero: React.FC = () => {
       <section id="hero" className="bg-paper text-ink">
         <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-5 pb-16 pt-28 sm:px-8 sm:pb-24 sm:pt-32 lg:grid-cols-12 lg:items-center lg:gap-14 lg:px-12">
           {/* Portrait, large, beside the text */}
-          <figure className="mx-auto w-full max-w-sm lg:col-span-5 lg:max-w-none">
+          <figure className="mx-auto w-full max-w-xs lg:col-span-4 lg:col-start-2 lg:max-w-none">
             <img
               src={`${basePath}images/profile1.jpg`}
               alt={t.hero.name}
@@ -47,12 +47,12 @@ const Hero: React.FC = () => {
             />
           </figure>
 
-          <div className="lg:col-span-7">
+          <div className="lg:col-span-6">
             <p className="font-mono text-xs tracking-wide text-ink-mute sm:text-sm">
               {t.hero.role} — {t.hero.location}
             </p>
 
-            <h1 className="mt-4 font-display font-normal not-italic uppercase leading-[0.95] tracking-[-0.01em] text-[clamp(2.5rem,7vw,4.75rem)]">
+            <h1 className="mt-4 font-display font-normal not-italic uppercase leading-[0.95] tracking-[-0.01em] text-[clamp(2.25rem,6vw,4rem)]">
               <span className="block">{t.hero.firstName}</span>
               <span className="block">{t.hero.lastName}</span>
             </h1>
