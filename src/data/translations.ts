@@ -62,6 +62,29 @@ export const translations = {
         },
       ],
     },
+    speaking: {
+      title: 'Speaking',
+      talks: [
+        {
+          id: '1',
+          date: '12/10/2026',
+          event: 'CaptureDoc Seminar',
+          venue: 'Hyatt Regency, Algiers',
+          title: 'Identify: local eKYC in seconds',
+          coSpeakers: 'With Ikram Bekkiche and Ferhat Boutaleb',
+          description:
+            'Concept and live demo of **Identify**, a 100% local electronic Know-Your-Customer platform I lead as **Tech Lead**, built by [CaptureDoc](http://capturedoc.com/) with **Djezzy** and available on the Djezzy marketplace. Businesses buy a volume of identity checks and plug them into their own app or website. The customer photographs their ID, the platform reads it and extracts the data, then a live selfie is matched against the document photo with a liveness check. Everything is processed in-country, for full data sovereignty.',
+          topics: ['eKYC', 'Document OCR', 'Face matching', 'Liveness detection', 'Data sovereignty'],
+          photos: [
+            { src: 'seminar-1.jpg', alt: 'Ahmed presenting Identify on stage, speaker slide behind him' },
+            { src: 'seminar-2.jpg', alt: 'Ahmed, Ikram Bekkiche and Ferhat Boutaleb at the lectern during the live demo' },
+            { src: 'seminar-3.jpg', alt: 'Ahmed at the lectern beside the CaptureDoc banner' },
+            { src: 'seminar-4.jpg', alt: 'Seminar audience at the Hyatt Regency, Algiers' },
+            { src: 'seminar-5.jpg', alt: 'Group photo of the CaptureDoc seminar team and guests' },
+          ],
+        },
+      ],
+    },
     projects: {
       title: 'Personal Projects',
       source: 'Source',
@@ -294,6 +317,29 @@ export const translations = {
             'PKI',
             'ISO 18013-5',
             'Microservices',
+          ],
+        },
+      ],
+    },
+    speaking: {
+      title: 'Conférences',
+      talks: [
+        {
+          id: '1',
+          date: '12/10/2026',
+          event: 'Séminaire CaptureDoc',
+          venue: 'Hyatt Regency, Alger',
+          title: 'Identify : l’eKYC local en quelques secondes',
+          coSpeakers: 'Avec Ikram Bekkiche et Ferhat Boutaleb',
+          description:
+            'Présentation et démo en direct d’**Identify**, une plateforme d’identification électronique (eKYC) 100 % locale que je dirige en tant que **Tech Lead**, développée par [CaptureDoc](http://capturedoc.com/) avec **Djezzy** et disponible sur la marketplace Djezzy. Les entreprises achètent un volume de vérifications d’identité et les intègrent directement dans leur application ou leur site. Le client photographie sa pièce d’identité, la plateforme la lit et en extrait les données, puis un selfie en direct est comparé à la photo du document avec un contrôle de vivacité. Tout est traité dans le pays, pour une souveraineté totale des données.',
+          topics: ['eKYC', 'OCR de documents', 'Comparaison faciale', 'Détection de vivacité', 'Souveraineté des données'],
+          photos: [
+            { src: 'seminar-1.jpg', alt: 'Ahmed présentant Identify sur scène, diapositive des intervenants derrière lui' },
+            { src: 'seminar-2.jpg', alt: 'Ahmed, Ikram Bekkiche et Ferhat Boutaleb au pupitre pendant la démo en direct' },
+            { src: 'seminar-3.jpg', alt: 'Ahmed au pupitre à côté de la bannière CaptureDoc' },
+            { src: 'seminar-4.jpg', alt: 'Le public du séminaire au Hyatt Regency, Alger' },
+            { src: 'seminar-5.jpg', alt: 'Photo de groupe de l’équipe CaptureDoc et des invités du séminaire' },
           ],
         },
       ],

@@ -10,7 +10,7 @@ const Projects: React.FC = () => {
   const t = translations[language];
 
   return (
-    <SectionShell id="projects" index="03" title={t.projects.title}>
+    <SectionShell id="projects" index="04" title={t.projects.title}>
       <ol className="border-t border-rule">
         {t.projects.projects.map((project, i) => (
           <li
