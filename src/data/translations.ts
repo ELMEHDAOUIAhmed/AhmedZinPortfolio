@@ -79,10 +79,12 @@ export const translations = {
     projects: {
       title: 'Projects',
       source: 'Source',
+      buy: 'Buy here',
       projects: [
         {
           id: '1',
           name: 'eKYC — Identify',
+          liveUrl: 'https://solutions.djezzy.dz/solution-marketplace-detail/identify',
           client: 'CaptureDoc × Djezzy',
           description:
             'Tech Lead of a **100% local electronic Know-Your-Customer** platform. Businesses buy a volume of identity checks and integrate them into their own apps or websites. All data is processed in-country, for full data sovereignty.',
@@ -356,10 +358,12 @@ export const translations = {
     projects: {
       title: 'Projets',
       source: 'Code',
+      buy: 'Acheter ici',
       projects: [
         {
           id: '1',
           name: 'eKYC — Identify',
+          liveUrl: 'https://solutions.djezzy.dz/solution-marketplace-detail/identify',
           client: 'CaptureDoc × Djezzy',
           description:
             'Tech Lead d’une plateforme d’**identification électronique (eKYC) 100 % locale**. Les entreprises achètent un volume de vérifications d’identité et les intègrent dans leurs applications ou sites. Toutes les données sont traitées dans le pays, pour une souveraineté totale.',
