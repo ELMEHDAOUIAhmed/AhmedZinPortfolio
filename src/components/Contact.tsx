@@ -24,7 +24,7 @@ const Contact: React.FC = () => {
   };
 
   const triggerMailtoFallback = (name: string, message: string) => {
-    const mailtoUrl = `mailto:elmehdaoui.ahmed77@gmail.com?subject=Contact%20from%20Portfolio%20(${encodeURIComponent(name)})&body=${encodeURIComponent(message)}`;
+    const mailtoUrl = `mailto:aelmehdaoui@capturedoc.com?subject=Contact%20from%20Portfolio%20(${encodeURIComponent(name)})&body=${encodeURIComponent(message)}`;
     window.location.href = mailtoUrl;
   };
 
@@ -111,10 +111,10 @@ const Contact: React.FC = () => {
           <div className="lg:col-span-4">
             <p className="text-lg text-ink-soft leading-relaxed">{t.contact.subtitle}</p>
             <a
-              href="mailto:elmehdaoui.ahmed77@gmail.com"
-              className="mt-4 inline-block font-medium text-accent hover:text-accent-dark underline underline-offset-4"
+              href="mailto:aelmehdaoui@capturedoc.com"
+              className="mt-4 inline-block font-medium text-ink hover:text-ink-soft underline underline-offset-4"
             >
-              elmehdaoui.ahmed77@gmail.com
+              aelmehdaoui@capturedoc.com
             </a>
           </div>
 
