@@ -2,68 +2,59 @@ import React from 'react';
 import { useLanguage } from '../contexts/LanguageContext';
 import { translations } from '../data/translations';
 import { parseMarkdownText } from '../utils/parseMarkdown';
-import { getTechColor } from '../utils/techColors';
+import SectionShell from './SectionShell';
 
+/** The single About section: the longer story, then skills as a plain index. */
 const Skills: React.FC = () => {
   const { language } = useLanguage();
   const t = translations[language];
 
   return (
-    <section id="skills" className="py-8 sm:py-12 lg:py-16 xl:py-20 bg-gradient-to-br from-white to-blue-50/50 dark:from-gray-900 dark:to-blue-900/20 relative overflow-hidden">
-      {/* Background decorative elements */}
-      <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute top-16 sm:top-32 right-16 sm:right-32 w-48 sm:w-80 h-48 sm:h-80 bg-gradient-to-br from-blue-400/10 to-blue-600/10 rounded-full blur-3xl"></div>
-        <div className="absolute bottom-16 sm:bottom-32 left-16 sm:left-32 w-48 sm:w-80 h-48 sm:h-80 bg-gradient-to-tr from-blue-500/10 to-blue-700/10 rounded-full blur-3xl"></div>
-      </div>
+    <SectionShell id="about" index="01" title={t.skills.aboutMe.title}>
+      <p className="max-w-[62ch] text-lg leading-relaxed text-ink-soft sm:text-xl">
+        {parseMarkdownText(t.skills.aboutMe.text)}
+      </p>
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-
-        {/* Main content layout - About Me on left, Skills on right */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 xl:gap-16">
-          
-          {/* Left side - About Me section */}
-          <div className="lg:order-1 flex items-center">
-            <div className="bg-white/30 dark:bg-gray-800/30 backdrop-blur-xl rounded-xl sm:rounded-2xl p-4 sm:p-6 border border-white/20 dark:border-gray-700/20 shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105 w-full">
-              {/* About text */}
-              <div className="text-gray-700 dark:text-gray-300 leading-relaxed text-sm sm:text-base">
-                {parseMarkdownText(t.skills.aboutMe.text)}
-              </div>
-            </div>
+      <h3 className="mt-14 font-mono text-xs tracking-wide text-ink-mute">{t.skills.title}</h3>
+      <dl className="mt-4 border-t border-rule">
+        {Object.entries(t.skills.categories).map(([key, category]) => (
+          <div
+            key={key}
+            className="grid grid-cols-1 gap-1 border-b border-rule py-4 sm:grid-cols-9 sm:gap-6"
+          >
+            <dt className="text-sm font-semibold sm:col-span-3">{category.title}</dt>
+            <dd className="font-mono text-sm text-ink-soft sm:col-span-6">
+              {category.skills.join(' · ')}
+            </dd>
           </div>
+        ))}
+      </dl>
 
-          {/* Right side - Skills section */}
-          <div className="lg:order-2">
-            {/* Skills title */}
-            <div className="text-center mb-6 sm:mb-8">
-              <h2 className="text-xl sm:text-2xl lg:text-3xl font-bold text-gray-900 dark:text-white">
-                {t.skills.title}
-              </h2>
-            </div>
-            
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
-              {Object.entries(t.skills.categories).map(([key, category]) => (
-                <div key={key} className="bg-white/30 dark:bg-gray-800/30 backdrop-blur-xl rounded-xl sm:rounded-2xl p-3 sm:p-4 lg:p-6 border border-white/20 dark:border-gray-700/20 shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105">
-                  <h3 className="text-sm sm:text-base lg:text-lg font-semibold text-gray-900 dark:text-white mb-2 sm:mb-3 lg:mb-4">
-                    {category.title}
-                  </h3>
-                  <div className="flex flex-wrap gap-1.5 sm:gap-2">
-                    {category.skills.map((skill, skillIndex) => (
-                      <span
-                        key={skillIndex}
-                        className={`px-2 py-0.5 sm:px-2.5 sm:py-1 lg:px-3 lg:py-1 rounded-full text-xs font-medium backdrop-blur-sm border hover:scale-105 transition-all duration-200 ${getTechColor(skill)}`}
-                      >
-                        {skill}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-
+      <div className="mt-14 grid grid-cols-1 gap-12 sm:grid-cols-9 sm:gap-6">
+        <div className="sm:col-span-6">
+          <h3 className="font-mono text-xs tracking-wide text-ink-mute">{t.skills.educationTitle}</h3>
+          <ol className="mt-4 border-t border-rule">
+            {t.skills.education.map((e) => (
+              <li key={e.degree} className="grid grid-cols-1 gap-1 border-b border-rule py-4 sm:grid-cols-6 sm:gap-6">
+                <p className="font-mono text-sm text-ink-mute sm:col-span-2">{e.period}</p>
+                <p className="text-sm sm:col-span-4">
+                  <span className="font-semibold">{e.degree}</span>
+                  {e.school && <span className="text-ink-soft">, {e.school}</span>}
+                </p>
+              </li>
+            ))}
+          </ol>
+        </div>
+        <div className="sm:col-span-3">
+          <h3 className="font-mono text-xs tracking-wide text-ink-mute">{t.skills.spokenTitle}</h3>
+          <ul className="mt-4 border-t border-rule">
+            {t.skills.spoken.map((l) => (
+              <li key={l} className="border-b border-rule py-4 text-sm">{l}</li>
+            ))}
+          </ul>
         </div>
       </div>
-    </section>
+    </SectionShell>
   );
 };
 
