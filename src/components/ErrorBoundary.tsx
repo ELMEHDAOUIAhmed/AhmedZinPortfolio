@@ -26,25 +26,22 @@ class ErrorBoundary extends Component<Props, State> {
     public render() {
         if (this.state.hasError) {
             return (
-                <div className="min-h-screen flex items-center justify-center bg-gray-900 text-white p-6">
-                    <div className="max-w-md w-full bg-gray-800 rounded-2xl p-6 border border-gray-700 shadow-2xl text-center space-y-4">
-                        <div className="w-12 h-12 rounded-full bg-red-500/20 text-red-400 flex items-center justify-center mx-auto text-2xl font-bold">
-                            !
-                        </div>
-                        <h2 className="text-xl font-bold text-white">Something went wrong</h2>
-                        <p className="text-gray-300 text-sm">
+                <div className="min-h-screen flex items-center bg-paper text-ink p-6">
+                    <div className="max-w-md w-full mx-auto border-t border-ink pt-6 space-y-4">
+                        <h2 className="text-2xl">Something went wrong</h2>
+                        <p className="text-ink-soft text-sm">
                             An unexpected error occurred while loading this section.
                         </p>
                         {this.state.error && (
-                            <pre className="text-xs bg-black/40 text-red-300 p-3 rounded-lg overflow-x-auto text-left font-mono">
+                            <pre className="text-xs border border-rule p-3 overflow-x-auto font-mono text-accent">
                                 {this.state.error.message}
                             </pre>
                         )}
                         <button
                             onClick={() => window.location.reload()}
-                            className="px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-sm font-semibold transition-all shadow-lg hover:scale-105"
+                            className="bg-ink text-paper hover:bg-accent px-5 py-2.5 text-sm font-medium transition-colors"
                         >
-                            Reload Page
+                            Reload page
                         </button>
                     </div>
                 </div>

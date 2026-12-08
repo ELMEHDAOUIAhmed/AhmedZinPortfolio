@@ -1,0 +1,87 @@
+/*
+ * Self-hosted type, all Collletttivo, SIL OFL 1.1. Licences in src/assets/fonts/<family>/OFL.txt.
+ * Paths are relative so Vite fingerprints them and the GitHub Pages base path keeps working.
+ */
+
+/* Display: Mazius Display */
+@font-face {
+  font-family: 'Mazius Display';
+  src: url('./assets/fonts/mazius-display/MaziusDisplay-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Mazius Display';
+  src: url('./assets/fonts/mazius-display/MaziusDisplay-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Mazius Display';
+  src: url('./assets/fonts/mazius-display/MaziusDisplay-Extraitalic.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Mazius Display';
+  src: url('./assets/fonts/mazius-display/MaziusDisplay-ExtraItalicBold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Text: Ronzino */
+@font-face {
+  font-family: 'Ronzino';
+  src: url('./assets/fonts/ronzino/Ronzino-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Ronzino';
+  src: url('./assets/fonts/ronzino/Ronzino-Oblique.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Ronzino';
+  src: url('./assets/fonts/ronzino/Ronzino-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Ronzino';
+  src: url('./assets/fonts/ronzino/Ronzino-MediumOblique.woff2') format('woff2');
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Ronzino';
+  src: url('./assets/fonts/ronzino/Ronzino-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Ronzino';
+  src: url('./assets/fonts/ronzino/Ronzino-BoldOblique.woff2') format('woff2');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Mono: Necto Mono */
+@font-face {
+  font-family: 'Necto Mono';
+  src: url('./assets/fonts/necto-mono/NectoMono-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
