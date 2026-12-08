@@ -22,7 +22,7 @@ const Projects: React.FC = () => {
             </p>
             <div className="sm:col-span-7">
               <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
-                <h3 className="font-display text-xl font-bold leading-tight tracking-tight sm:text-2xl">
+                <h3 className="font-display text-xl font-normal leading-tight tracking-tight sm:text-2xl">
                   {project.name}
                 </h3>
                 {project.githubUrl && (

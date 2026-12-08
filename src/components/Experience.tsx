@@ -21,7 +21,7 @@ const Experience: React.FC = () => {
               {exp.timeline}
             </p>
             <div className="sm:col-span-7">
-              <h3 className="font-display text-xl font-bold leading-tight tracking-tight sm:text-2xl">
+              <h3 className="font-display text-xl font-normal leading-tight tracking-tight sm:text-2xl">
                 {exp.title}
               </h3>
               <p className="mt-1 text-base text-ink-soft">{parseMarkdownText(exp.company)}</p>

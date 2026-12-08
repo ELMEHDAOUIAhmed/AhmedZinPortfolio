@@ -17,7 +17,7 @@ const SectionShell: React.FC<SectionShellProps> = ({ id, index, title, children 
       <div className="grid grid-cols-1 gap-y-8 border-t border-ink py-14 sm:py-20 lg:grid-cols-12 lg:gap-x-10">
         <header className="lg:col-span-3">
           <p className="font-mono text-xs tracking-wide text-ink-mute">{index}</p>
-          <h2 className="mt-2 font-display text-3xl font-bold leading-none tracking-tight sm:text-4xl">
+          <h2 className="mt-2 font-display text-3xl font-normal leading-none tracking-tight sm:text-4xl">
             {title}
           </h2>
         </header>
