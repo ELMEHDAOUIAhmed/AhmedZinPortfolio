@@ -28,7 +28,7 @@ class ErrorBoundary extends Component<Props, State> {
             return (
                 <div className="min-h-screen flex items-center bg-paper text-ink p-6">
                     <div className="max-w-md w-full mx-auto border-t border-ink pt-6 space-y-4">
-                        <h2 className="text-2xl font-bold tracking-tight">Something went wrong</h2>
+                        <h2 className="text-2xl">Something went wrong</h2>
                         <p className="text-ink-soft text-sm">
                             An unexpected error occurred while loading this section.
                         </p>

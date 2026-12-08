@@ -8,8 +8,32 @@
   }
 
   body {
-    @apply bg-paper text-ink antialiased;
-    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    @apply bg-paper text-ink font-sans text-base;
+    font-feature-settings: 'kern', 'liga';
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Headings use the display face. Weight 400 by default: Mazius is drawn to be set large and light. */
+  h1,
+  h2,
+  h3 {
+    @apply font-display;
+    font-weight: 400;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  code,
+  kbd,
+  pre,
+  samp,
+  time {
+    @apply font-mono;
+    font-variant-numeric: tabular-nums;
   }
 
   ::selection {

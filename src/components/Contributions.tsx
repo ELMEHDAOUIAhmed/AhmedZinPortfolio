@@ -23,7 +23,7 @@ const Contributions: React.FC = () => {
             <article key={project.id} className="py-8 first:pt-0">
               <div className="flex flex-col lg:flex-row lg:items-baseline lg:justify-between gap-4">
                 <div className="flex-1 max-w-2xl">
-                  <h3 className="text-xl sm:text-2xl font-bold tracking-tight">
+                  <h3 className="text-xl sm:text-2xl">
                     {project.name}{' '}
                     <span className="font-mono text-sm font-normal text-ink-mute">v{project.pubVersion}</span>
                   </h3>

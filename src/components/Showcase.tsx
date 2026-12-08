@@ -43,7 +43,7 @@ const Showcase: React.FC = () => {
               <p className="mt-4 font-mono text-xs uppercase tracking-wider text-ink-mute">
                 {portfolio.category}
               </p>
-              <h3 className="mt-1 text-lg font-semibold">
+              <h3 className="mt-1 text-lg">
                 <a
                   href={portfolio.url}
                   target="_blank"
