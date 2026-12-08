@@ -35,7 +35,7 @@ const Hero: React.FC = () => {
           </p>
 
           {/* Name, set large and flush left */}
-          <h1 className="col-span-12 mt-6 font-display font-normal uppercase leading-[0.86] tracking-[-0.03em] text-[clamp(3rem,13.5vw,10.5rem)]">
+          <h1 className="col-span-12 mt-6 font-display font-normal not-italic uppercase leading-[0.95] tracking-[-0.01em] text-[clamp(3rem,13.5vw,10.5rem)]">
             <span className="block">{t.hero.firstName}</span>
             <span className="block">{t.hero.lastName}</span>
           </h1>
