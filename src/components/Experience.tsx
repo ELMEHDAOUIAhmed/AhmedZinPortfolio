@@ -28,6 +28,13 @@ const Experience: React.FC = () => {
               <p className="mt-4 max-w-[62ch] leading-relaxed text-ink-soft">
                 {parseMarkdownText(exp.description)}
               </p>
+              {exp.highlights.length > 0 && (
+                <ul className="mt-4 max-w-[62ch] list-['–\00a0'] space-y-1 pl-4 leading-relaxed text-ink-soft">
+                  {exp.highlights.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              )}
               <p className="mt-4 font-mono text-xs text-ink-mute">
                 {exp.technologies.join(' · ')}
               </p>

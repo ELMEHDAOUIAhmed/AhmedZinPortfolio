@@ -21,7 +21,10 @@ const Projects: React.FC = () => {
               {String(i + 1).padStart(2, '0')}
             </p>
             <div className="sm:col-span-7">
-              <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
+              {project.client && (
+                <p className="font-mono text-xs text-ink-mute">{project.client}</p>
+              )}
+              <div className="mt-1 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
                 <h3 className="font-display text-xl font-normal leading-tight tracking-tight sm:text-2xl">
                   {project.name}
                 </h3>
@@ -39,6 +42,13 @@ const Projects: React.FC = () => {
               <p className="mt-3 max-w-[62ch] leading-relaxed text-ink-soft">
                 {parseMarkdownText(project.description)}
               </p>
+              {project.highlights && project.highlights.length > 0 && (
+                <ul className="mt-4 max-w-[62ch] list-['–\00a0'] space-y-1 pl-4 leading-relaxed text-ink-soft">
+                  {project.highlights.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              )}
               <p className="mt-4 font-mono text-xs text-ink-mute">
                 {project.technologies.join(' · ')}
               </p>

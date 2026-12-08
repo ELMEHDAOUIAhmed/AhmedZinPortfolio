@@ -15,7 +15,7 @@ export const translations = {
       role: 'Software Engineer',
       location: 'Algiers, Algeria',
       aboutText:
-        "**Software Engineer** with a Master's degree in **Software Engineering** from **USTHB**. Specialized in **backend** development with **GoLang** and mobile development with **Flutter**.",
+        "**Software engineer** working across **mobile**, **backend and APIs**, **AI-driven automation** and **deployment**. Master's in **Software Engineering** from **USTHB**, now building AI document and identity products at **CaptureDoc**.",
       buttons: {
         previewCV: 'CV',
         contactMe: 'Email',
@@ -26,39 +26,30 @@ export const translations = {
       },
     },
     experience: {
-      title: 'Professional Experience',
+      title: 'Experience',
       experiences: [
         {
           id: '1',
-          title: 'Professional Services Engineer',
+          title: 'Professional Services – AI R&D Engineer',
           company: '[CaptureDoc](http://capturedoc.com/)',
-          timeline: '08/2025 - Today',
+          timeline: '08/2025 – Present',
           description:
-            'Business process iteration and automation using advanced technologies to streamline workflows and enhance operational efficiency.',
-          technologies: [
-            'Automation',
-            'Facial Recognition',
-            'OCR',
-            'Total Agility',
-            'Kofax',
-            'DocuShare',
-          ],
+            'Designing and implementing **cognitive document capture** and **intelligent process automation** with AI for document understanding and workflow optimisation. Fine-tuning and deploying **multimodal language models** for document classification, data extraction and content analysis, and building AI pipelines that combine **NLP** and **computer vision**, orchestrated through **Tungsten TotalAgility (TTA)**.',
+          highlights: [] as string[],
+          technologies: ['Multimodal LLMs', 'VLMs', 'NLP', 'Computer Vision', 'Python', 'Tungsten TotalAgility', 'Docker'],
         },
         {
           id: '2',
-          title: 'Software Engineering Intern',
+          title: 'Software Engineering Intern — Mobile Driving License (mDL)',
           company: '[HB Technologies SPA](https://www.hb-technologies.com.dz/en/)',
-          timeline: '11/2024 - 07/2025',
+          timeline: '11/2024 – 07/2025',
           description:
-            'Designed and developed a **digital driving license solution** compliant with **ISO 18013-5**. It includes two mobile apps (holder & verifier) and an issuer platform, built on **microservices**. Backend in **GoLang**, mobile apps in **Flutter**, facial recognition in **Python**. Secured with **Public Key Infrastructure (PKI)** and **Redis** for cryptographic key storage.',
-          technologies: [
-            'GoLang',
-            'Flutter',
-            'Python',
-            'PKI',
-            'ISO 18013-5',
-            'Microservices',
+            'Designed and developed a **mobile driving license** solution compliant with **ISO 18013-5**: two mobile apps (holder and verifier) and a platform for the issuing authority, built on **microservices**. Backend in **GoLang**, apps in **Flutter**, facial recognition in **Python**, secured with **PKI** and **Redis** for key storage.',
+          highlights: [
+            'Enabled secure international use of digital licenses by following global interoperability standards.',
+            'Reduced fraud risk with PKI encryption, facial recognition and electronic signatures.',
           ],
+          technologies: ['GoLang', 'Flutter', 'Python', 'PKI', 'Redis', 'ISO 18013-5', 'Microservices'],
         },
       ],
     },
@@ -86,9 +77,37 @@ export const translations = {
       ],
     },
     projects: {
-      title: 'Personal Projects',
+      title: 'Projects',
       source: 'Source',
       projects: [
+        {
+          id: '1',
+          name: 'eKYC — Identify',
+          client: 'CaptureDoc × Djezzy',
+          description:
+            'Tech Lead of a **100% local electronic Know-Your-Customer** platform. Businesses buy a volume of identity checks and integrate them into their own apps or websites. All data is processed in-country, for full data sovereignty.',
+          highlights: [
+            'Led the solution architecture and a microservices backend, containerised and deployed with Docker.',
+            'Integrated several AI models to automate identity verification.',
+            'Built the license system that lets customers buy and consume a quota of verifications.',
+            'Security by design, validated by a penetration test with no vulnerabilities reported.',
+            'Owned delivery end to end, from architecture to DevOps and production.',
+          ],
+          technologies: ['Microservices', 'Docker', 'Face matching', 'Liveness detection', 'OCR'],
+        },
+        {
+          id: '2',
+          name: 'Digibilan',
+          client: 'CaptureDoc × Société Générale Algérie',
+          description:
+            'Intelligent processing of financial statements full of dense tables, cutting processing time from 45 min–1 h to under 5 min.',
+          highlights: [
+            'Integrated vision-language models (VLMs) to extract and structure complex tables.',
+            'Designed the backend that orchestrates the extraction pipeline and serves results through APIs.',
+            'Cut manual data entry for the bank’s analysts significantly.',
+          ],
+          technologies: ['VLMs', 'Python', 'REST APIs'],
+        },
         {
           id: '3',
           name: 'IoT Bike Rental Mobile App',
@@ -185,52 +204,49 @@ export const translations = {
       ]
     },
     skills: {
-      title: 'Technical Expertise',
+      title: 'Technical skills',
       aboutMe: {
         title: 'About',
-        text: 'I led a project to develop a **mobile driving license (mDL) solution**— a **secure digital alternative** to physical licenses based on **ISO 18013-5**. It automates key processes like **document capture**, **biometric enrollment**, and **real-time verification**. This transition from paper to digital boosted speed, security, and fraud resistance, showing how **smart automation** is vital in modern identity systems.'
+        text: 'I work across the whole engineering cycle: **requirements analysis**, **functional specifications**, **UML/BPMN modelling** and designing **robust, secure architectures**. I lead technical teams, deliver **containerised microservice platforms** and put **AI models into production** in agile environments.',
       },
       categories: {
         languages: {
           title: 'Languages',
-          skills: [
-            'Dart',
-            'GoLang',
-            'PHP',
-            'JavaScript',
-            'Python',
-            'C',
-            'Java',
-          ],
+          skills: ['Python', 'Dart', 'GoLang', 'Java', 'C', 'PHP', 'JavaScript', 'HTML', 'CSS'],
         },
-        mobile: {
-          title: 'Mobile & Frontend',
-          skills: ['Flutter', 'HTML', 'CSS', 'JavaScript', 'JavaFX', 'React'],
+        ai: {
+          title: 'AI & Data',
+          skills: ['PyTorch', 'Transformers', 'Hugging Face', 'LangChain', 'OpenCV', 'spaCy', 'NLTK', 'Pandas', 'NumPy', 'face_recognition'],
         },
-        backend: {
-          title: 'Backend & Database',
-          skills: [
-            'Laravel',
-            'PostgreSQL',
-            'MongoDB',
-            'Redis',
-            'MySQL',
-            'Oracle',
-          ],
+        frameworks: {
+          title: 'Frameworks',
+          skills: ['Flutter', 'Riverpod', 'Gin', 'GORM', 'Flask', 'Laravel', 'JavaFX'],
+        },
+        devops: {
+          title: 'DevOps & Deployment',
+          skills: ['Docker', 'Containerised microservices', 'Packaging & release', 'License management'],
+        },
+        databases: {
+          title: 'Databases',
+          skills: ['PostgreSQL', 'Oracle', 'MongoDB', 'Redis'],
+        },
+        engineering: {
+          title: 'Engineering',
+          skills: ['Software architecture', 'Microservices', 'REST APIs', 'Secure backend', 'UML 2.0', 'BPMN 2.0', 'Agile', 'SQL / Data warehousing'],
         },
         tools: {
-          title: 'Tools & Methodologies',
-          skills: [
-            'UML 2.0',
-            'BPMN 2.0',
-            'Arduino',
-            'Agile',
-            'SQL',
-            'NoSQL',
-            'Data Warehousing',
-          ],
+          title: 'Tools',
+          skills: ['Git', 'Docker', 'Figma', 'WinDev', 'Arduino'],
         },
       },
+      educationTitle: 'Education',
+      education: [
+        { period: '2023 – 2025', degree: 'Master’s Degree in Software Engineering', school: 'USTHB' },
+        { period: '2020 – 2023', degree: 'Bachelor’s Degree in Information Systems and Software Engineering', school: 'USTHB' },
+        { period: '2019', degree: 'Scientific Baccalaureate, Experimental Sciences (with honours)', school: '' },
+      ],
+      spokenTitle: 'Languages',
+      spoken: ['English — Proficient', 'Arabic — Native', 'French — Good'],
     },
     contact: {
       title: 'Get In Touch',
@@ -274,7 +290,7 @@ export const translations = {
       role: 'Ingénieur Logiciel',
       location: 'Alger, Algérie',
       aboutText:
-        "**Ingénieur Logiciel** diplômé d'un Master en **Ingénierie de Logiciels** de l'**USTHB**. Spécialisé en développement **backend** avec **GoLang** et en développement mobile avec **Flutter**.",
+        "**Ingénieur logiciel** spécialisé en développement **mobile**, **backend et API**, **automatisation par l'IA** et **déploiement**. Master en **Ingénierie de Logiciels** de l'**USTHB**, je conçois aujourd'hui des produits d'IA documentaire et d'identité chez **CaptureDoc**.",
       buttons: {
         previewCV: 'CV',
         contactMe: 'E-mail',
@@ -285,39 +301,30 @@ export const translations = {
       },
     },
     experience: {
-      title: 'Expérience Professionnelle',
+      title: 'Expérience',
       experiences: [
         {
           id: '1',
-          title: 'Ingénieur Services Professionnels',
+          title: 'Services Professionnels – Ingénieur R&D IA',
           company: '[CaptureDoc](http://capturedoc.com/)',
-          timeline: '08/2025 - Aujourd\'hui',
+          timeline: '08/2025 – Aujourd’hui',
           description:
-            'Itération et automatisation des processus métier en utilisant des technologies avancées pour optimiser les flux de travail et améliorer l\'efficacité opérationnelle.',
-          technologies: [
-            'Automatisation',
-            'Reconnaissance Faciale',
-            'OCR',
-            'Total Agility',
-            'Kofax',
-            'DocuShare',
-          ],
+            'Conception et mise en œuvre de solutions de **capture cognitive de documents** et d’**automatisation intelligente des processus** basées sur l’IA. Fine-tuning et déploiement de **modèles de langage multimodaux** pour la classification, l’extraction de données et l’analyse de contenu, et création de pipelines combinant **NLP** et **vision par ordinateur**, orchestrés avec **Tungsten TotalAgility (TTA)**.',
+          highlights: [] as string[],
+          technologies: ['LLM multimodaux', 'VLM', 'NLP', 'Vision par ordinateur', 'Python', 'Tungsten TotalAgility', 'Docker'],
         },
         {
           id: '2',
-          title: 'Stagiaire en Ingénierie Logicielle',
+          title: 'Stagiaire Ingénieur Logiciel — Permis de conduire mobile (mDL)',
           company: '[HB Technologies SPA](https://www.hb-technologies.com.dz/en/)',
-          timeline: '11/2024 - 07/2025',
+          timeline: '11/2024 – 07/2025',
           description:
-            'Conception et développement d’une **solution de permis de conduire mobile** conforme à la norme **ISO 18013-5**. Comprend deux apps mobiles (titulaire & vérificateur) et une plateforme pour l’autorité, le tout en **microservices**. Backend en **GoLang**, apps en **Flutter**, reconnaissance faciale en **Python**. Sécurisé via **infrastructure à clé publique (PKI)** et **Redis** pour le stockage des clés.',
-          technologies: [
-            'GoLang',
-            'Flutter',
-            'Python',
-            'PKI',
-            'ISO 18013-5',
-            'Microservices',
+            'Conception et développement d’une solution de **permis de conduire mobile** conforme à la norme **ISO 18013-5** : deux applications mobiles (titulaire et vérificateur) et une plateforme pour l’autorité émettrice, en architecture **microservices**. Backend en **GoLang**, applications en **Flutter**, reconnaissance faciale en **Python**, sécurisé par une **PKI** et **Redis** pour le stockage des clés.',
+          highlights: [
+            'Usage international sécurisé des permis numériques grâce au respect des standards d’interopérabilité.',
+            'Réduction des risques de fraude via le chiffrement PKI, la reconnaissance faciale et la signature électronique.',
           ],
+          technologies: ['GoLang', 'Flutter', 'Python', 'PKI', 'Redis', 'ISO 18013-5', 'Microservices'],
         },
       ],
     },
@@ -345,9 +352,37 @@ export const translations = {
       ],
     },
     projects: {
-      title: 'Projets Personnels',
+      title: 'Projets',
       source: 'Code',
       projects: [
+        {
+          id: '1',
+          name: 'eKYC — Identify',
+          client: 'CaptureDoc × Djezzy',
+          description:
+            'Tech Lead d’une plateforme d’**identification électronique (eKYC) 100 % locale**. Les entreprises achètent un volume de vérifications d’identité et les intègrent dans leurs applications ou sites. Toutes les données sont traitées dans le pays, pour une souveraineté totale.',
+          highlights: [
+            'Architecture de la solution et backend en microservices, conteneurisé et déployé avec Docker.',
+            'Intégration de plusieurs modèles d’IA pour automatiser la vérification d’identité.',
+            'Système de licences permettant d’acheter et de consommer un quota de vérifications.',
+            'Sécurité dès la conception, validée par un test d’intrusion sans vulnérabilité relevée.',
+            'Responsable de la livraison de bout en bout, de l’architecture au DevOps et à la production.',
+          ],
+          technologies: ['Microservices', 'Docker', 'Comparaison faciale', 'Détection de vivacité', 'OCR'],
+        },
+        {
+          id: '2',
+          name: 'Digibilan',
+          client: 'CaptureDoc × Société Générale Algérie',
+          description:
+            'Traitement intelligent des bilans financiers riches en tableaux denses, réduisant le temps de traitement de 45 min–1 h à moins de 5 min.',
+          highlights: [
+            'Intégration de modèles vision-langage (VLM) pour extraire et structurer des tableaux complexes.',
+            'Conception du backend qui orchestre le pipeline d’extraction et expose les résultats via des API.',
+            'Forte réduction de la saisie manuelle pour les analystes de la banque.',
+          ],
+          technologies: ['VLMs', 'Python', 'REST APIs'],
+        },
         {
           id: '3',
           name: 'App Mobile Location de Vélos IoT',
@@ -444,51 +479,49 @@ export const translations = {
       ]
     },
     skills: {
-      title: 'Expertise Technique',
+      title: 'Compétences techniques',
       aboutMe: {
         title: 'À propos',
-        text: 'J’ai dirigé un projet de développement d’une **solution de permis de conduire mobile (mDL)** — une **alternative numérique sécurisée** aux permis physiques, basée sur la norme **ISO 18013-5**. Elle automatise des processus clés comme la **capture de documents**, l’**enrôlement biométrique** et la **vérification en temps réel**. Cette transition du papier au numérique a amélioré la rapidité, la sécurité et la résistance à la fraude, démontrant que **l’automatisation intelligente** est essentielle dans les systèmes d’identité modernes.',
+        text: 'J’interviens sur tout le cycle d’ingénierie : **analyse des besoins**, **spécifications fonctionnelles**, **modélisation UML/BPMN** et conception d’**architectures robustes et sécurisées**. Je dirige des équipes techniques, livre des **plateformes de microservices conteneurisées** et mets des **modèles d’IA en production** dans des environnements agiles.',
       },
       categories: {
         languages: {
           title: 'Langages',
-          skills: [
-            'Dart',
-            'GoLang',
-            'PHP',
-            'JavaScript',
-            'Python',
-            'C',
-            'Java',
-          ],
+          skills: ['Python', 'Dart', 'GoLang', 'Java', 'C', 'PHP', 'JavaScript', 'HTML', 'CSS'],
         },
-        mobile: {
-          title: 'Mobile & Frontend',
-          skills: ['Flutter', 'HTML', 'CSS', 'JavaScript', 'JavaFX', 'React'],
+        ai: {
+          title: 'IA & Données',
+          skills: ['PyTorch', 'Transformers', 'Hugging Face', 'LangChain', 'OpenCV', 'spaCy', 'NLTK', 'Pandas', 'NumPy', 'face_recognition'],
         },
-        backend: {
-          title: 'Backend & Base de Données',
-          skills: [
-            'Laravel',
-            'PostgreSQL',
-            'MongoDB',
-            'Redis',
-            'MySQL',
-            'Oracle',
-          ],
+        frameworks: {
+          title: 'Frameworks',
+          skills: ['Flutter', 'Riverpod', 'Gin', 'GORM', 'Flask', 'Laravel', 'JavaFX'],
+        },
+        devops: {
+          title: 'DevOps & Déploiement',
+          skills: ['Docker', 'Microservices conteneurisés', 'Packaging & release', 'Gestion de licences'],
+        },
+        databases: {
+          title: 'Bases de données',
+          skills: ['PostgreSQL', 'Oracle', 'MongoDB', 'Redis'],
+        },
+        engineering: {
+          title: 'Ingénierie',
+          skills: ['Architecture logicielle', 'Microservices', 'API REST', 'Backend sécurisé', 'UML 2.0', 'BPMN 2.0', 'Agile', 'SQL / Data warehousing'],
         },
         tools: {
-          title: 'Outils & Méthodologies',
-          skills: [
-            'UML 2.0',
-            'BPMN 2.0',
-            'Arduino',
-            'Agile',
-            'SQL',
-            'Entrepôts de Données',
-          ],
+          title: 'Outils',
+          skills: ['Git', 'Docker', 'Figma', 'WinDev', 'Arduino'],
         },
       },
+      educationTitle: 'Formation',
+      education: [
+        { period: '2023 – 2025', degree: 'Master en Ingénierie de Logiciels', school: 'USTHB' },
+        { period: '2020 – 2023', degree: 'Licence en Systèmes d’Information et Génie Logiciel', school: 'USTHB' },
+        { period: '2019', degree: 'Baccalauréat scientifique, Sciences expérimentales (mention Bien)', school: '' },
+      ],
+      spokenTitle: 'Langues',
+      spoken: ['Anglais — Courant', 'Arabe — Langue maternelle', 'Français — Bon niveau'],
     },
     contact: {
       title: 'Contactez-Moi',
