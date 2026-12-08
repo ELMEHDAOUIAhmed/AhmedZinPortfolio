@@ -3,10 +3,14 @@ import { useLanguage } from '../contexts/LanguageContext';
 import { translations } from '../data/translations';
 import { parseMarkdownText } from '../utils/parseMarkdown';
 
-const EMAIL = 'elmehdaoui.ahmed77@gmail.com';
+const EMAIL = 'aelmehdaoui@capturedoc.com';
 
 const linkClass =
   'underline decoration-rule decoration-1 underline-offset-[6px] transition-colors hover:text-accent hover:decoration-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent';
+
+// The email link stays in ink on hover too; only the rule darkens.
+const emailLinkClass =
+  'text-ink underline decoration-rule decoration-1 underline-offset-[6px] transition-colors hover:decoration-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink';
 
 const Hero: React.FC = () => {
   const { language } = useLanguage();
@@ -53,7 +57,7 @@ const Hero: React.FC = () => {
                 </button>
               </li>
               <li>
-                <a href={`mailto:${EMAIL}`} className={linkClass}>
+                <a href={`mailto:${EMAIL}`} className={emailLinkClass}>
                   {t.hero.buttons.contactMe}
                 </a>
               </li>
