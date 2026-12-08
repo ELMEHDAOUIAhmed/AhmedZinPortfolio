@@ -146,6 +146,21 @@ export const translations = {
         },
       ],
     },
+    certificates: {
+      title: 'Certificates',
+      items: [
+        { date: '12/2026', name: 'TotalAgility Advanced Form Design', issuer: 'Tungsten Automation' },
+        { date: '12/2026', name: 'TotalAgility Scripting and Integration', issuer: 'Tungsten Automation' },
+        { date: '12/2026', name: 'TotalAgility Exception Management', issuer: 'Tungsten Automation' },
+        { date: '12/2026', name: 'TotalAgility Advanced Resourcing', issuer: 'Tungsten Automation' },
+        { date: '12/2026', name: 'TotalAgility Workflow Advanced Process Design', issuer: 'Tungsten Automation' },
+        { date: '03/2026', name: 'TotalAgility Transformation Benchmarking', issuer: 'Tungsten Automation' },
+        { date: '03/2026', name: 'TotalAgility Transformation Classification', issuer: 'Tungsten Automation' },
+        { date: '12/2025', name: 'TotalAgility Workflow Extended Form Design', issuer: 'Tungsten Automation' },
+        { date: '11/2025', name: 'TotalAgility Workflow Extended Process Design', issuer: 'Tungsten Automation' },
+        { date: '11/2025', name: 'TotalAgility Workflow Business Rules and Business Data', issuer: 'Tungsten Automation' },
+      ],
+    },
     showcase: {
       title: 'Portfolio Showcase',
       // subtitle: 'Explore my diverse range of creative works and projects',
@@ -419,6 +434,21 @@ export const translations = {
             "Développement d'un logiciel en JavaFX avec base de données SQL pour gérer l'inventaire, les bons de commande et les opérations de production pour une société laitière.",
           technologies: ['JavaFX', 'SQL', 'Conception Base de Données'],
         },
+      ],
+    },
+    certificates: {
+      title: 'Certifications',
+      items: [
+        { date: '12/2026', name: 'TotalAgility Advanced Form Design', issuer: 'Tungsten Automation' },
+        { date: '12/2026', name: 'TotalAgility Scripting and Integration', issuer: 'Tungsten Automation' },
+        { date: '12/2026', name: 'TotalAgility Exception Management', issuer: 'Tungsten Automation' },
+        { date: '12/2026', name: 'TotalAgility Advanced Resourcing', issuer: 'Tungsten Automation' },
+        { date: '12/2026', name: 'TotalAgility Workflow Advanced Process Design', issuer: 'Tungsten Automation' },
+        { date: '03/2026', name: 'TotalAgility Transformation Benchmarking', issuer: 'Tungsten Automation' },
+        { date: '03/2026', name: 'TotalAgility Transformation Classification', issuer: 'Tungsten Automation' },
+        { date: '12/2025', name: 'TotalAgility Workflow Extended Form Design', issuer: 'Tungsten Automation' },
+        { date: '11/2025', name: 'TotalAgility Workflow Extended Process Design', issuer: 'Tungsten Automation' },
+        { date: '11/2025', name: 'TotalAgility Workflow Business Rules and Business Data', issuer: 'Tungsten Automation' },
       ],
     },
     showcase: {
