@@ -50,6 +50,15 @@ export default {
       },
       fontFamily: {
         sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+        // Placeholder until the display face is chosen; swap this one entry.
+        display: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+        mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Consolas', 'monospace'],
+      },
+      colors: {
+        paper: '#F4F2ED',
+        ink: { DEFAULT: '#151515', soft: '#4A4843', mute: '#7A766E' },
+        rule: '#D8D3C9',
+        accent: { DEFAULT: '#C8361B', dark: '#A52B14' },
       },
     },
   },

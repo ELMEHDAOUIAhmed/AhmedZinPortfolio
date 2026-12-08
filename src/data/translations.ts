@@ -9,29 +9,20 @@ export const translations = {
       contact: 'Contact',
     },
     hero: {
-      greeting: 'Hi, My name is',
       name: 'ELMEHDAOUI Ahmed',
-      location: 'Algeria, Algiers',
-      chips: [
-        'Software Engineer',
-        'Mobile & Full-Stack Developer',
-        'IoT Projects',
-        'Process Automation',
-        'Master\'s graduate in Software Engineering',
-      ],
-      aboutTitle: 'About Me',
+      firstName: 'Ahmed',
+      lastName: 'Elmehdaoui',
+      role: 'Software Engineer',
+      location: 'Algiers, Algeria',
       aboutText:
         "**Software Engineer** with a Master's degree in **Software Engineering** from **USTHB**. Specialized in **backend** development with **GoLang** and mobile development with **Flutter**.",
       buttons: {
-        previewCV: 'Preview CV',
-        contactMe: 'Contact Me',
+        previewCV: 'CV',
+        contactMe: 'Email',
       },
       modal: {
         title: 'CV Preview',
         downloadButton: 'Download CV',
-      },
-      aboutMe: {
-        title: 'About Me',
       },
     },
     experience: {
@@ -73,6 +64,7 @@ export const translations = {
     },
     projects: {
       title: 'Personal Projects',
+      source: 'Source',
       projects: [
         {
           id: '3',
@@ -172,7 +164,7 @@ export const translations = {
     skills: {
       title: 'Technical Expertise',
       aboutMe: {
-        title: 'About Me',
+        title: 'About',
         text: 'I led a project to develop a **mobile driving license (mDL) solution**— a **secure digital alternative** to physical licenses based on **ISO 18013-5**. It automates key processes like **document capture**, **biometric enrollment**, and **real-time verification**. This transition from paper to digital boosted speed, security, and fraud resistance, showing how **smart automation** is vital in modern identity systems.'
       },
       categories: {
@@ -253,29 +245,20 @@ export const translations = {
       contact: 'Contact',
     },
     hero: {
-      greeting: 'Salut, je m\'appelle',
       name: 'ELMEHDAOUI Ahmed',
-      location: 'Algérie, Alger',
-      chips: [
-        'Ingénieur Logiciel',
-        'Développeur Mobile & Full-Stack',
-        'Projets IoT',
-        'Automatisation des processus',
-        'Diplômé d’un Master Ingénierie de Logiciels',
-      ],
-      aboutTitle: 'À Propos de Moi',
+      firstName: 'Ahmed',
+      lastName: 'Elmehdaoui',
+      role: 'Ingénieur Logiciel',
+      location: 'Alger, Algérie',
       aboutText:
         "**Ingénieur Logiciel** diplômé d'un Master en **Ingénierie de Logiciels** de l'**USTHB**. Spécialisé en développement **backend** avec **GoLang** et en développement mobile avec **Flutter**.",
       buttons: {
-        previewCV: 'Aperçu CV',
-        contactMe: 'Contactez-Moi',
+        previewCV: 'CV',
+        contactMe: 'E-mail',
       },
       modal: {
         title: 'Aperçu CV',
         downloadButton: 'Télécharger CV',
-      },
-      aboutMe: {
-        title: 'À Propos de Moi',
       },
     },
     experience: {
@@ -317,6 +300,7 @@ export const translations = {
     },
     projects: {
       title: 'Projets Personnels',
+      source: 'Code',
       projects: [
         {
           id: '3',
@@ -416,7 +400,7 @@ export const translations = {
     skills: {
       title: 'Expertise Technique',
       aboutMe: {
-        title: 'À Propos de Moi',
+        title: 'À propos',
         text: 'J’ai dirigé un projet de développement d’une **solution de permis de conduire mobile (mDL)** — une **alternative numérique sécurisée** aux permis physiques, basée sur la norme **ISO 18013-5**. Elle automatise des processus clés comme la **capture de documents**, l’**enrôlement biométrique** et la **vérification en temps réel**. Cette transition du papier au numérique a amélioré la rapidité, la sécurité et la résistance à la fraude, démontrant que **l’automatisation intelligente** est essentielle dans les systèmes d’identité modernes.',
       },
       categories: {
