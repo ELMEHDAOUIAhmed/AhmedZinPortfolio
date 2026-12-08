@@ -213,7 +213,7 @@ export const translations = {
           stats: {
             downloads: '1K+',
             stars: '1',
-            forks: '3'
+            forks: '8'
           }
         }
       ]
@@ -503,7 +503,7 @@ export const translations = {
           stats: {
             downloads: '1K+',
             stars: '1',
-            forks: '3'
+            forks: '8'
           }
         }
       ]

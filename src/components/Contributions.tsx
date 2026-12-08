@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { useLanguage } from '../contexts/LanguageContext';
 import { translations } from '../data/translations';
-import SectionHeading from './SectionHeading';
+import SectionShell from './SectionShell';
 import TechList from './TechList';
 
 const Contributions: React.FC = () => {
@@ -14,9 +14,7 @@ const Contributions: React.FC = () => {
   };
 
   return (
-    <section id="contributions" className="py-16 sm:py-24">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <SectionHeading>{t.contributions.title}</SectionHeading>
+    <SectionShell id="contributions" index="07" title={t.contributions.title}>
 
         <div className="divide-y divide-rule border-b border-rule">
           {t.contributions.projects.map((project) => (
@@ -86,8 +84,7 @@ const Contributions: React.FC = () => {
             </article>
           ))}
         </div>
-      </div>
-    </section>
+    </SectionShell>
   );
 };
 

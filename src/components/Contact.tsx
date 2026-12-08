@@ -3,7 +3,7 @@ import { useLanguage } from '../contexts/LanguageContext';
 import { translations } from '../data/translations';
 import { supabase, isSupabaseConfigured } from '../lib/supabase';
 import type { ContactForm } from '../types';
-import SectionHeading from './SectionHeading';
+import SectionShell from './SectionShell';
 
 const Contact: React.FC = () => {
   const { language } = useLanguage();
@@ -103,12 +103,10 @@ const Contact: React.FC = () => {
   const labelClass = 'block font-mono text-xs uppercase tracking-wider text-ink-mute mb-1';
 
   return (
-    <section id="contact" className="py-16 sm:py-24">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <SectionHeading>{t.contact.title}</SectionHeading>
+    <SectionShell id="contact" index="08" title={t.contact.title}>
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
-          <div className="lg:col-span-4">
+        <div className="space-y-10">
+          <div className="max-w-xl">
             <p className="text-lg text-ink-soft leading-relaxed">{t.contact.subtitle}</p>
             <a
               href="mailto:aelmehdaoui@capturedoc.com"
@@ -118,7 +116,7 @@ const Contact: React.FC = () => {
             </a>
           </div>
 
-          <form onSubmit={handleSubmit} className="lg:col-span-8 space-y-8">
+          <form onSubmit={handleSubmit} className="space-y-8 max-w-3xl">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               <div>
                 <label htmlFor="name" className={labelClass}>
@@ -183,8 +181,7 @@ const Contact: React.FC = () => {
             </div>
           </form>
         </div>
-      </div>
-    </section>
+    </SectionShell>
   );
 };
 

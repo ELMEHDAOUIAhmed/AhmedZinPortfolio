@@ -2,20 +2,18 @@ import React from 'react';
 import { useLanguage } from '../contexts/LanguageContext';
 import { translations } from '../data/translations';
 import { acknowledgments, DEFAULT_PROFILE_IMAGE } from '../data/acknowledgments';
-import SectionHeading from './SectionHeading';
+import SectionShell from './SectionShell';
 
 const Acknowledgments: React.FC = () => {
   const { language } = useLanguage();
   const t = translations[language];
 
   return (
-    <section id="acknowledgments" className="py-16 sm:py-24">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <SectionHeading>{t.acknowledgments.title}</SectionHeading>
+    <SectionShell id="acknowledgments" index="09" title={t.acknowledgments.title}>
 
-        <p className="max-w-3xl text-ink-soft leading-relaxed">{t.acknowledgments.academicIntegrityText}</p>
+        <p className="max-w-[65ch] text-ink-soft leading-relaxed">{t.acknowledgments.academicIntegrityText}</p>
 
-        <ul className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 border-t border-rule">
+        <ul className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-x-8 border-t border-rule">
           {acknowledgments.map((person) => (
             <li key={person.id} className="py-6 border-b border-rule flex gap-4">
               <img
@@ -40,8 +38,7 @@ const Acknowledgments: React.FC = () => {
             </li>
           ))}
         </ul>
-      </div>
-    </section>
+    </SectionShell>
   );
 };
 

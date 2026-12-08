@@ -1,7 +1,7 @@
 import React from 'react';
 import { useLanguage } from '../contexts/LanguageContext';
 import { translations } from '../data/translations';
-import SectionHeading from './SectionHeading';
+import SectionShell from './SectionShell';
 import TechList from './TechList';
 
 const Showcase: React.FC = () => {
@@ -17,11 +17,9 @@ const Showcase: React.FC = () => {
   };
 
   return (
-    <section id="showcase" className="py-16 sm:py-24">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <SectionHeading>{t.showcase.title}</SectionHeading>
+    <SectionShell id="showcase" index="06" title={t.showcase.title}>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-12">
           {t.showcase.portfolios.map((portfolio) => (
             <article key={portfolio.id} className="group">
               <a
@@ -58,8 +56,7 @@ const Showcase: React.FC = () => {
             </article>
           ))}
         </div>
-      </div>
-    </section>
+    </SectionShell>
   );
 };
 
