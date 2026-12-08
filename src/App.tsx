@@ -4,7 +4,6 @@ import Hero from './components/Hero';
 import Experience from './components/Experience';
 import Projects from './components/Projects';
 import Speaking from './components/Speaking';
-import Certificates from './components/Certificates';
 import Showcase from './components/Showcase';
 import Contributions from './components/Contributions';
 import Skills from './components/Skills';
@@ -27,7 +26,6 @@ const MainPage: React.FC = () => {
         <Experience />
         <Speaking />
         <Projects />
-        <Certificates />
         <Showcase />
         <Contributions />
         <Contact />

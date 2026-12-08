@@ -44,6 +44,21 @@ const Skills: React.FC = () => {
               </li>
             ))}
           </ol>
+
+          <h3 className="mt-12 font-mono text-xs tracking-wide text-ink-mute">
+            {t.skills.certificatesTitle}
+          </h3>
+          <p className="mt-4 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 border-y border-rule py-4 text-sm">
+            <span>{t.skills.certificatesText}</span>
+            <a
+              href="https://www.linkedin.com/in/elmehdaoui-ahmed/details/certifications/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-mono text-ink underline decoration-rule underline-offset-4 transition-colors hover:text-accent hover:decoration-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+            >
+              {t.skills.certificatesLink} ↗
+            </a>
+          </p>
         </div>
         <div className="sm:col-span-3">
           <h3 className="font-mono text-xs tracking-wide text-ink-mute">{t.skills.spokenTitle}</h3>
