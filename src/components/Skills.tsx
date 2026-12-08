@@ -48,8 +48,7 @@ const Skills: React.FC = () => {
           <h3 className="mt-12 font-mono text-xs tracking-wide text-ink-mute">
             {t.skills.certificatesTitle}
           </h3>
-          <p className="mt-4 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 border-y border-rule py-4 text-sm">
-            <span>{t.skills.certificatesText}</span>
+          <p className="mt-4 border-y border-rule py-4 text-sm">
             <a
               href="https://www.linkedin.com/in/elmehdaoui-ahmed/details/certifications/"
               target="_blank"
