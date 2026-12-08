@@ -22,6 +22,11 @@ export const LanguageProvider: React.FC<LanguageProviderProps> = ({ children }) 
     setLanguage(initialLanguage);
   }, []);
 
+  // Keep <html lang> in sync so hyphenation and screen readers use the right language.
+  useEffect(() => {
+    document.documentElement.lang = language;
+  }, [language]);
+
   const toggleLanguage = () => {
     const newLanguage = language === 'en' ? 'fr' : 'en';
     setLanguage(newLanguage);
