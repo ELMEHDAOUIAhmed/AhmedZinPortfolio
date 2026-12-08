@@ -34,7 +34,7 @@ const Header: React.FC = () => {
       <header className="hidden md:block fixed top-0 left-0 right-0 z-50 bg-paper border-b border-rule">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           <div className="flex items-center justify-between h-14">
-            <a href="#hero" className="text-base font-bold tracking-tight">
+            <a href="#hero" className="font-display text-xl leading-none">
               AhmedZin<span className="text-accent">.</span>
             </a>
 
@@ -60,7 +60,7 @@ const Header: React.FC = () => {
       <div className="md:hidden fixed bottom-0 left-0 right-0 z-50">
         <nav className="bg-paper border-t border-ink">
           <div className="px-4 flex items-center justify-between h-14">
-            <a href="#hero" className="text-base font-bold tracking-tight">
+            <a href="#hero" className="font-display text-xl leading-none">
               AhmedZin<span className="text-accent">.</span>
             </a>
             <div className="flex items-center gap-5">
