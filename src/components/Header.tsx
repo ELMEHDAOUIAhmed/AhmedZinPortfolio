@@ -1,5 +1,4 @@
 import React, { useState } from 'react';
-import { Menu, X } from 'lucide-react';
 import { useLanguage } from '../contexts/LanguageContext';
 import { translations } from '../data/translations';
 
@@ -9,10 +8,7 @@ const Header: React.FC = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   const scrollToSection = (sectionId: string) => {
-    const element = document.getElementById(sectionId);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-    }
+    document.getElementById(sectionId)?.scrollIntoView({ behavior: 'smooth' });
     setIsMobileMenuOpen(false);
   };
 
@@ -22,118 +18,83 @@ const Header: React.FC = () => {
     { id: 'contact', label: t.nav.contact },
   ];
 
+  const languageButton = (
+    <button
+      onClick={toggleLanguage}
+      className="font-mono text-xs uppercase tracking-wider text-ink-soft hover:text-accent transition-colors px-1 py-1"
+      aria-label={language === 'en' ? 'Passer en français' : 'Switch to English'}
+    >
+      {language === 'en' ? 'EN / fr' : 'FR / en'}
+    </button>
+  );
+
   return (
     <>
-      {/* Desktop Header - Hidden on mobile */}
-      <header className="hidden md:block fixed top-0 left-0 right-0 z-50 bg-white/5 backdrop-blur-2xl border-b border-white/10 shadow-2xl">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="flex items-center justify-between h-16">
-            <div className="flex items-center">
-              <div className="relative text-xl font-bold text-gray-700 transition-all duration-300 hover:scale-110 cursor-default">
-                <span className="relative z-10">AhmedZin.</span>
-              </div>
-            </div>
+      {/* Desktop header */}
+      <header className="hidden md:block fixed top-0 left-0 right-0 z-50 bg-paper border-b border-rule">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex items-center justify-between h-14">
+            <a href="#hero" className="text-base font-bold tracking-tight">
+              AhmedZin<span className="text-accent">.</span>
+            </a>
 
-            {/* Desktop Navigation */}
-            <nav className="flex items-center space-x-6 ml-auto mr-4">
-              {navItems.map((item) => (
-                <button
-                  key={item.id}
-                  onClick={() => scrollToSection(item.id)}
-                  className="relative text-base text-gray-700 hover:text-blue-600 transition-all duration-300 font-medium group px-2 py-1"
-                >
-                  <span className="relative z-10">{item.label}</span>
-                  <div className="absolute inset-0 bg-white/10 backdrop-blur-sm rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                </button>
-              ))}
-            </nav>
-
-            {/* Desktop Controls */}
-            <div className="flex items-center space-x-3">
-              <button
-                onClick={toggleLanguage}
-                className="relative p-2 rounded-xl bg-white/10 backdrop-blur-2xl hover:bg-white/20 transition-all duration-300 border border-white/10 group overflow-hidden"
-                aria-label="Toggle language"
-              >
-                <span className="text-sm font-bold text-gray-700 relative z-10 min-w-[20px] flex items-center justify-center">
-                  {language.toUpperCase()}
-                </span>
-              </button>
+            <div className="flex items-center gap-8">
+              <nav className="flex items-center gap-6">
+                {navItems.map((item) => (
+                  <button
+                    key={item.id}
+                    onClick={() => scrollToSection(item.id)}
+                    className="text-sm text-ink-soft hover:text-ink underline-offset-4 hover:underline decoration-accent decoration-2"
+                  >
+                    {item.label}
+                  </button>
+                ))}
+              </nav>
+              {languageButton}
             </div>
           </div>
         </div>
       </header>
 
-      {/* Mobile Bottom Navigation - Only visible on mobile */}
-      <div className="md:hidden fixed bottom-0 left-0 right-0 z-50 bottom-nav-fixed">
-        <nav className="bg-white/10 backdrop-blur-3xl border-t border-white/20 shadow-2xl">
-          <div className="max-w-7xl mx-auto px-4 relative z-10">
-            <div className="flex items-center justify-between py-3">
-              {/* Logo/Name */}
-              <div className="relative text-lg font-bold text-gray-700 transition-all duration-300 cursor-default">
-                <span className="relative z-10">AhmedZin.</span>
-              </div>
-
-              {/* Controls */}
-              <div className="flex items-center space-x-3">
-                {/* Language Toggle */}
-                <button
-                  onClick={toggleLanguage}
-                  className="relative p-2 rounded-xl bg-white/10 backdrop-blur-2xl hover:bg-white/20 transition-all duration-300 border border-white/10"
-                  aria-label="Toggle language"
-                >
-                  <span className="text-sm font-bold text-gray-700 relative z-10">
-                    {language.toUpperCase()}
-                  </span>
-                </button>
-
-                {/* Menu Button */}
-                <button
-                  onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-                  className="relative p-2 rounded-xl bg-white/10 backdrop-blur-2xl hover:bg-white/20 transition-all duration-300 border border-white/10"
-                  aria-label="Toggle menu"
-                >
-                  {isMobileMenuOpen ? (
-                    <X className="w-4 h-4 text-gray-700 relative z-10" />
-                  ) : (
-                    <Menu className="w-4 h-4 text-gray-700 relative z-10" />
-                  )}
-                </button>
-              </div>
+      {/* Mobile bottom bar */}
+      <div className="md:hidden fixed bottom-0 left-0 right-0 z-50">
+        <nav className="bg-paper border-t border-ink">
+          <div className="px-4 flex items-center justify-between h-14">
+            <a href="#hero" className="text-base font-bold tracking-tight">
+              AhmedZin<span className="text-accent">.</span>
+            </a>
+            <div className="flex items-center gap-5">
+              {languageButton}
+              <button
+                onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+                className="font-mono text-xs uppercase tracking-wider text-ink px-1 py-1"
+                aria-expanded={isMobileMenuOpen}
+                aria-controls="mobile-menu"
+              >
+                {isMobileMenuOpen ? 'Close' : 'Menu'}
+              </button>
             </div>
           </div>
         </nav>
       </div>
 
-      {/* Mobile Vertical Menu Popup */}
+      {/* Mobile menu sheet */}
       {isMobileMenuOpen && (
-        <div className="md:hidden fixed inset-0 z-40 flex items-end justify-center">
-          {/* Backdrop */}
-          <div 
-            className="absolute inset-0 bg-black/50 backdrop-blur-sm"
-            onClick={() => setIsMobileMenuOpen(false)}
-          />
-          
-          {/* Menu Panel */}
-          <div className="relative w-full max-w-sm mx-4 mb-20 bg-white/15 backdrop-blur-3xl rounded-2xl border border-white/20 shadow-3xl overflow-hidden animate-slide-up">
-            <div className="p-6">
-              <h3 className="text-lg font-semibold text-gray-900 mb-4 text-center">
-                Navigation
-              </h3>
-              
-              <div className="space-y-2">
-                {navItems.map((item, index) => (
+        <div className="md:hidden fixed inset-0 z-40" id="mobile-menu">
+          <div className="absolute inset-0 bg-ink/40" onClick={() => setIsMobileMenuOpen(false)} />
+          <div className="absolute bottom-14 left-0 right-0 bg-paper border-t border-ink">
+            <ul>
+              {navItems.map((item) => (
+                <li key={item.id} className="border-b border-rule last:border-b-0">
                   <button
-                    key={item.id}
                     onClick={() => scrollToSection(item.id)}
-                    className="w-full text-left px-4 py-3 rounded-xl text-black hover:text-blue-600 hover:bg-white/10 transition-all duration-300 font-medium"
-                    style={{ animationDelay: `${index * 50}ms` }}
+                    className="w-full text-left px-4 py-4 text-lg font-semibold hover:text-accent"
                   >
                     {item.label}
                   </button>
-                ))}
-              </div>
-            </div>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       )}

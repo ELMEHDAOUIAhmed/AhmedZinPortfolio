@@ -1,9 +1,9 @@
 import React, { useState } from 'react';
-import { Send, CheckCircle, AlertCircle } from 'lucide-react';
 import { useLanguage } from '../contexts/LanguageContext';
 import { translations } from '../data/translations';
 import { supabase, isSupabaseConfigured } from '../lib/supabase';
 import type { ContactForm } from '../types';
+import SectionHeading from './SectionHeading';
 
 const Contact: React.FC = () => {
   const { language } = useLanguage();
@@ -98,53 +98,62 @@ const Contact: React.FC = () => {
   };
 
 
-  return (
-    <section id="contact" className="py-8 sm:py-12 lg:py-16 xl:py-20 bg-gradient-to-br from-gray-50 to-blue-50/50 dark:from-gray-800 dark:to-blue-900/20 relative overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="text-center mb-8 sm:mb-12 lg:mb-16">
-          <h2 className="text-xl sm:text-2xl lg:text-3xl xl:text-4xl font-bold text-gray-900 dark:text-white mb-2 sm:mb-4">
-            {t.contact.title}
-          </h2>
-          <p className="text-base sm:text-lg lg:text-xl text-gray-600 dark:text-gray-300">
-            {t.contact.subtitle}
-          </p>
-        </div>
+  const fieldClass =
+    'w-full px-0 py-2 bg-transparent border-0 border-b border-ink/40 text-ink placeholder:text-ink-mute focus:outline-none focus:ring-0 focus:border-accent transition-colors';
+  const labelClass = 'block font-mono text-xs uppercase tracking-wider text-ink-mute mb-1';
 
-        <div className="max-w-2xl mx-auto">
-          <form onSubmit={handleSubmit} className="bg-white/30 dark:bg-gray-900/30 backdrop-blur-xl rounded-xl sm:rounded-2xl shadow-2xl p-4 sm:p-6 lg:p-8 border border-white/20 dark:border-gray-700/20">
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-3 sm:gap-4 lg:gap-6 mb-3 sm:mb-4 lg:mb-6">
+  return (
+    <section id="contact" className="py-16 sm:py-24">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <SectionHeading>{t.contact.title}</SectionHeading>
+
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
+          <div className="lg:col-span-4">
+            <p className="text-lg text-ink-soft leading-relaxed">{t.contact.subtitle}</p>
+            <a
+              href="mailto:elmehdaoui.ahmed77@gmail.com"
+              className="mt-4 inline-block font-medium text-accent hover:text-accent-dark underline underline-offset-4"
+            >
+              elmehdaoui.ahmed77@gmail.com
+            </a>
+          </div>
+
+          <form onSubmit={handleSubmit} className="lg:col-span-8 space-y-8">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               <div>
-                <label htmlFor="name" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
+                <label htmlFor="name" className={labelClass}>
                   {t.contact.form.name}
                 </label>
                 <input
                   type="text"
                   id="name"
                   name="name"
+                  autoComplete="name"
                   value={formData.name}
                   onChange={handleChange}
-                  className="w-full px-3 py-2 sm:px-4 sm:py-3 rounded-lg sm:rounded-xl border border-white/20 dark:border-gray-600/20 bg-white/50 dark:bg-gray-800/50 backdrop-blur-sm text-gray-900 dark:text-white focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-200 text-sm sm:text-base"
+                  className={fieldClass}
                   placeholder={t.contact.form.placeholders.name}
                 />
               </div>
               <div>
-                <label htmlFor="email" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
+                <label htmlFor="email" className={labelClass}>
                   {t.contact.form.email}
                 </label>
                 <input
                   type="email"
                   id="email"
                   name="email"
+                  autoComplete="email"
                   value={formData.email}
                   onChange={handleChange}
-                  className="w-full px-3 py-2 sm:px-4 sm:py-3 rounded-lg sm:rounded-xl border border-white/20 dark:border-gray-600/20 bg-white/50 dark:bg-gray-800/50 backdrop-blur-sm text-gray-900 dark:text-white focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-200 text-sm sm:text-base"
+                  className={fieldClass}
                   placeholder={t.contact.form.placeholders.email}
                 />
               </div>
             </div>
 
-            <div className="mb-3 sm:mb-4 lg:mb-6">
-              <label htmlFor="message" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
+            <div>
+              <label htmlFor="message" className={labelClass}>
                 {t.contact.form.message}
               </label>
               <textarea
@@ -153,46 +162,25 @@ const Contact: React.FC = () => {
                 rows={4}
                 value={formData.message}
                 onChange={handleChange}
-                className="w-full px-3 py-2 sm:px-4 sm:py-3 rounded-lg sm:rounded-xl border border-white/20 dark:border-gray-600/20 bg-white/50 dark:bg-gray-800/50 backdrop-blur-sm text-gray-900 dark:text-white focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-200 text-sm sm:text-base resize-none"
+                className={`${fieldClass} resize-none`}
                 placeholder={t.contact.form.placeholders.message}
               />
             </div>
 
-            <button
-              type="submit"
-              disabled={status === 'sending'}
-              className="w-full bg-gradient-to-r from-blue-600 to-blue-800 hover:from-blue-700 hover:to-blue-900 disabled:from-gray-400 disabled:to-gray-500 text-white font-medium py-2 sm:py-2.5 lg:py-3 px-4 sm:px-6 rounded-lg sm:rounded-xl transition-all duration-300 flex items-center justify-center space-x-2 disabled:opacity-50 disabled:cursor-not-allowed shadow-lg hover:shadow-xl hover:scale-105 disabled:hover:scale-100 text-sm sm:text-base"
-            >
-              {status === 'sending' ? (
-                <>
-                  <div className="animate-spin rounded-full h-4 w-4 sm:h-5 sm:w-5 border-b-2 border-white border-t-2 border-t-transparent"></div>
-                  <span>{t.contact.form.sending}</span>
-                </>
-              ) : (
-                <>
-                  <Send className="w-4 h-4 sm:w-5 sm:h-5" />
-                  <span>{t.contact.form.submit}</span>
-                </>
-              )}
-            </button>
+            <div className="flex flex-col sm:flex-row sm:items-center gap-4">
+              <button
+                type="submit"
+                disabled={status === 'sending'}
+                className="bg-ink text-paper hover:bg-accent disabled:bg-ink-mute disabled:cursor-not-allowed font-medium px-6 py-3 transition-colors"
+              >
+                {status === 'sending' ? t.contact.form.sending : `${t.contact.form.submit} →`}
+              </button>
 
-            {status === 'success' && (
-              <div className="mt-3 sm:mt-4 p-3 sm:p-4 bg-green-100/80 dark:bg-green-900/50 backdrop-blur-sm border border-green-200/50 dark:border-green-700/50 rounded-lg sm:rounded-xl flex items-center space-x-2">
-                <CheckCircle className="w-4 h-4 sm:w-5 sm:h-5 text-green-600 dark:text-green-400" />
-                <span className="text-green-800 dark:text-green-200 text-sm sm:text-base">
-                  {statusMessage || t.contact.success}
-                </span>
-              </div>
-            )}
-
-            {status === 'error' && (
-              <div className="mt-3 sm:mt-4 p-3 sm:p-4 bg-red-100/80 dark:bg-red-900/50 backdrop-blur-sm border border-red-200/50 dark:border-red-700/50 rounded-lg sm:rounded-xl flex items-center space-x-2">
-                <AlertCircle className="w-4 h-4 sm:w-5 sm:h-5 text-red-600 dark:text-red-400" />
-                <span className="text-red-800 dark:text-red-200 text-sm sm:text-base">
-                  {statusMessage || t.contact.error}
-                </span>
-              </div>
-            )}
+              <p role="status" aria-live="polite" className="text-sm">
+                {status === 'success' && <span>{statusMessage || t.contact.success}</span>}
+                {status === 'error' && <span className="text-accent">{statusMessage || t.contact.error}</span>}
+              </p>
+            </div>
           </form>
         </div>
       </div>

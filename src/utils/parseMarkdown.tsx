@@ -9,7 +9,7 @@ export const parseMarkdownText = (text: string): React.ReactNode => {
     if (part.startsWith('**') && part.endsWith('**')) {
       const boldText = part.slice(2, -2);
       return (
-        <strong key={index} className="font-semibold text-gray-900 dark:text-white">
+        <strong key={index} className="font-semibold text-ink">
           {boldText}
         </strong>
       );
@@ -25,7 +25,7 @@ export const parseMarkdownText = (text: string): React.ReactNode => {
           href={url}
           target="_blank"
           rel="noopener noreferrer"
-          className="font-semibold text-blue-600 dark:text-blue-400 hover:text-blue-800 dark:hover:text-blue-300 transition-colors duration-200 underline decoration-2 underline-offset-2"
+          className="font-semibold text-accent hover:text-accent-dark underline underline-offset-2"
         >
           {linkText}
         </a>
