@@ -9,7 +9,7 @@ const Acknowledgments: React.FC = () => {
   const t = translations[language];
 
   return (
-    <SectionShell id="acknowledgments" index="09" title={t.acknowledgments.title}>
+    <SectionShell id="acknowledgments" index="08" title={t.acknowledgments.title}>
 
         <p className="max-w-[65ch] text-ink-soft leading-relaxed">{t.acknowledgments.academicIntegrityText}</p>
 

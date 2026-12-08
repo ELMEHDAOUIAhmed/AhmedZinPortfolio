@@ -14,7 +14,7 @@ const Contributions: React.FC = () => {
   };
 
   return (
-    <SectionShell id="contributions" index="07" title={t.contributions.title}>
+    <SectionShell id="contributions" index="06" title={t.contributions.title}>
 
         <div className="divide-y divide-rule border-b border-rule">
           {t.contributions.projects.map((project) => (

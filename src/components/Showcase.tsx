@@ -17,7 +17,7 @@ const Showcase: React.FC = () => {
   };
 
   return (
-    <SectionShell id="showcase" index="06" title={t.showcase.title}>
+    <SectionShell id="showcase" index="05" title={t.showcase.title}>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-12">
           {t.showcase.portfolios.map((portfolio) => (

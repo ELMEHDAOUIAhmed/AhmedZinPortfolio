@@ -103,7 +103,7 @@ const Contact: React.FC = () => {
   const labelClass = 'block font-mono text-xs uppercase tracking-wider text-ink-mute mb-1';
 
   return (
-    <SectionShell id="contact" index="08" title={t.contact.title}>
+    <SectionShell id="contact" index="07" title={t.contact.title}>
 
         <div className="space-y-10">
           <div className="max-w-xl">
