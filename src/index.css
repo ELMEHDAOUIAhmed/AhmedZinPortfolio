@@ -63,10 +63,35 @@
 
   body {
     @apply transition-colors duration-300;
-    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    @apply font-sans text-base;
+    font-feature-settings: 'kern', 'liga';
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
     color: rgb(17 24 39);
     /* Default to gray-900 */
     transition: color 0.3s ease, background-color 0.3s ease;
+  }
+
+  /* Headings use the display face. Weight 400 by default: Mazius is drawn to be set large and light. */
+  h1,
+  h2,
+  h3 {
+    @apply font-display;
+    font-weight: 400;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  code,
+  kbd,
+  pre,
+  samp,
+  time {
+    @apply font-mono;
+    font-variant-numeric: tabular-nums;
   }
 
   /* Ensure text is always visible in dark mode */
