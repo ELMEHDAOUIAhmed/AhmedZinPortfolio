@@ -13,8 +13,8 @@ export default {
         },
         rule: '#D8D3C9',
         accent: {
-          DEFAULT: '#C8361B',
-          dark: '#A52B14',
+          DEFAULT: '#1F4FD8',
+          dark: '#1A3FA8',
         },
       },
       // Type system: Collletttivo trio, self-hosted (src/fonts.css, licences in src/assets/fonts).
@@ -22,12 +22,6 @@ export default {
         display: ['"Mazius Display"', 'Georgia', '"Times New Roman"', 'serif'],
         sans: ['Ronzino', 'system-ui', '-apple-system', '"Segoe UI"', 'sans-serif'],
         mono: ['"Necto Mono"', 'ui-monospace', 'SFMono-Regular', 'Menlo', 'monospace'],
-      },
-      colors: {
-        paper: '#F4F2ED',
-        ink: { DEFAULT: '#151515', soft: '#4A4843', mute: '#7A766E' },
-        rule: '#D8D3C9',
-        accent: { DEFAULT: '#C8361B', dark: '#A52B14' },
       },
     },
     // Modular scale, ratio 1.25 (major third) from a 17px body. Replaces Tailwind's
