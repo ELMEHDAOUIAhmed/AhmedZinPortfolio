@@ -89,7 +89,7 @@ const Hero: React.FC = () => {
               onError={(e) => {
                 (e.currentTarget as HTMLImageElement).src = `${basePath}dev.png`;
               }}
-              className="aspect-[4/5] w-full object-cover grayscale"
+              className="aspect-[4/5] w-full object-cover"
             />
           </figure>
         </div>
