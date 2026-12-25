@@ -80,6 +80,7 @@ export const translations = {
       title: 'Projects',
       source: 'Source',
       buy: 'Buy here',
+      openApp: 'Open the app',
       projects: [
         {
           id: '1',
@@ -112,6 +113,24 @@ export const translations = {
         },
         {
           id: '3',
+          name: 'Year in Routes',
+          appUrl: 'https://year-in-routes.vercel.app/',
+          githubUrl: 'https://github.com/ELMEHDAOUIAhmed/year-in-routes',
+          image: {
+            src: 'images/year-in-routes.jpg',
+            alt: 'Year in Routes map film: a sample year of routes drawn over Lisbon, beside the video controls',
+          },
+          description:
+            'Web app that turns a year of **Strava** activities into a video for a story or feed. Load the export, pick a design and save an **MP4**.',
+          highlights: [
+            'Map film: a globe flies to each city and draws the year’s runs, rides, walks and swims on real maps.',
+            'Three more designs, Globe, Flight and Pile, made only from the shapes of the routes.',
+            'Activity files (GPX, TCX, FIT) are read in the browser and never uploaded. No account needed.',
+          ],
+          technologies: ['TypeScript', 'Vite', 'MapLibre GL', 'D3', 'Canvas', 'MP4 export'],
+        },
+        {
+          id: '4',
           name: 'IoT Bike Rental Mobile App',
           description:
             'Designed a mobile application with Flutter including an integrated payment system. Authenticated users can rent bikes equipped with smart locks developed with Arduino and Bluetooth.',
@@ -125,14 +144,14 @@ export const translations = {
           githubUrl: 'https://github.com/ELMEHDAOUIAhmed/Flutter_startup_bike_rental_app',
         },
         {
-          id: '4',
+          id: '5',
           name: 'Medical Records Management System',
           description:
             'Developed software in 5 days using RAD tool (WinDev) for frontend and backend, applying Agile methodologies for rapid development.',
           technologies: ['RAD', 'WinDev', 'Agile', 'Database Management'],
         },
         {
-          id: '5',
+          id: '6',
           name: 'Scientific Club Web Application',
           description:
             'Developed a university project with HTML, CSS, JavaScript and PHP to manage a student database, including a registration system with email verification and contact form.',
@@ -140,7 +159,7 @@ export const translations = {
           githubUrl: 'https://github.com/ELMEHDAOUIAhmed/MC2022',
         },
         {
-          id: '6',
+          id: '7',
           name: 'Dairy Production Management System',
           description:
             'Developed software in JavaFX with SQL database to manage inventory, purchase orders and production operations for a dairy company.',
@@ -359,6 +378,7 @@ export const translations = {
       title: 'Projets',
       source: 'Code',
       buy: 'Acheter ici',
+      openApp: 'Ouvrir l’app',
       projects: [
         {
           id: '1',
@@ -391,6 +411,24 @@ export const translations = {
         },
         {
           id: '3',
+          name: 'Year in Routes',
+          appUrl: 'https://year-in-routes.vercel.app/',
+          githubUrl: 'https://github.com/ELMEHDAOUIAhmed/year-in-routes',
+          image: {
+            src: 'images/year-in-routes.jpg',
+            alt: 'Film sur carte de Year in Routes : une année fictive de parcours tracée sur Lisbonne, à côté des réglages de la vidéo',
+          },
+          description:
+            'Application web qui transforme une année d’activités **Strava** en vidéo pour une story ou un post. On charge l’export, on choisit un design et on enregistre un **MP4**.',
+          highlights: [
+            'Film sur carte : un globe survole chaque ville et trace les courses, sorties vélo, marches et nages de l’année sur de vraies cartes.',
+            'Trois autres designs, Globe, Flight et Pile, créés uniquement à partir de la forme des parcours.',
+            'Les fichiers d’activité (GPX, TCX, FIT) sont lus dans le navigateur et jamais envoyés. Aucun compte requis.',
+          ],
+          technologies: ['TypeScript', 'Vite', 'MapLibre GL', 'D3', 'Canvas', 'Export MP4'],
+        },
+        {
+          id: '4',
           name: 'App Mobile Location de Vélos IoT',
           description:
             "Conception d'une application mobile avec Flutter comprenant un système de paiement intégré. Les utilisateurs authentifiés peuvent louer des vélos équipés de serrures intelligentes développées avec Arduino et Bluetooth.",
@@ -404,14 +442,14 @@ export const translations = {
           githubUrl: 'https://github.com/ELMEHDAOUIAhmed/Flutter_startup_bike_rental_app',
         },
         {
-          id: '4',
+          id: '5',
           name: 'Système de Gestion des Dossiers Médicaux',
           description:
             "Développement d'un logiciel en 5 jours avec un outil RAD (WinDev) pour le frontend et le backend, en appliquant des méthodes Agile pour un développement rapide.",
           technologies: ['RAD', 'WinDev', 'Agile', 'Gestion Base de Données'],
         },
         {
-          id: '5',
+          id: '6',
           name: 'Web App Club Scientifique',
           description:
             "Développement d'un projet universitaire avec HTML, CSS, JavaScript et PHP pour gérer une base de données d'étudiants, incluant un système d'inscriptions avec vérification email et formulaire de contact.",
@@ -419,7 +457,7 @@ export const translations = {
           githubUrl: 'https://github.com/ELMEHDAOUIAhmed/MC2022',
         },
         {
-          id: '6',
+          id: '7',
           name: 'Système de Gestion Société Laitière',
           description:
             "Développement d'un logiciel en JavaFX avec base de données SQL pour gérer l'inventaire, les bons de commande et les opérations de production pour une société laitière.",

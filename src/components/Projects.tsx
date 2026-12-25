@@ -28,26 +28,38 @@ const Projects: React.FC = () => {
                 <h3 className="font-display text-xl font-normal leading-tight tracking-tight sm:text-2xl">
                   {project.name}
                 </h3>
-                {project.liveUrl && (
-                  <a
-                    href={project.liveUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="font-mono text-sm text-ink underline decoration-rule underline-offset-4 transition-colors hover:text-accent hover:decoration-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-                  >
-                    {t.projects.buy} ↗
-                  </a>
-                )}
-                {project.githubUrl && (
-                  <a
-                    href={project.githubUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="font-mono text-sm text-ink underline decoration-rule underline-offset-4 transition-colors hover:text-accent hover:decoration-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-                  >
-                    {t.projects.source} ↗
-                  </a>
-                )}
+                <div className="flex flex-wrap gap-x-6 gap-y-1">
+                  {project.liveUrl && (
+                    <a
+                      href={project.liveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-mono text-sm text-ink underline decoration-rule underline-offset-4 transition-colors hover:text-accent hover:decoration-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                    >
+                      {t.projects.buy} ↗
+                    </a>
+                  )}
+                  {project.appUrl && (
+                    <a
+                      href={project.appUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-mono text-sm text-ink underline decoration-rule underline-offset-4 transition-colors hover:text-accent hover:decoration-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                    >
+                      {t.projects.openApp} ↗
+                    </a>
+                  )}
+                  {project.githubUrl && (
+                    <a
+                      href={project.githubUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-mono text-sm text-ink underline decoration-rule underline-offset-4 transition-colors hover:text-accent hover:decoration-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                    >
+                      {t.projects.source} ↗
+                    </a>
+                  )}
+                </div>
               </div>
               <p className="mt-3 max-w-[62ch] leading-relaxed text-ink-soft">
                 {parseMarkdownText(project.description)}
@@ -62,6 +74,23 @@ const Projects: React.FC = () => {
               <p className="mt-4 font-mono text-xs text-ink-mute">
                 {project.technologies.join(' · ')}
               </p>
+              {project.image && (
+                <a
+                  href={project.appUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-6 block border border-rule focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                >
+                  <img
+                    src={`${import.meta.env.BASE_URL}${project.image.src}`}
+                    alt={project.image.alt}
+                    width={1440}
+                    height={900}
+                    loading="lazy"
+                    className="h-auto w-full"
+                  />
+                </a>
+              )}
             </div>
           </li>
         ))}
